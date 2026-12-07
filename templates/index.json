@@ -113,27 +113,54 @@
           "type": "service",
           "settings": {
             "title": "Events Sounds & Lighting",
-            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet hendrerit volutpat. Sed in nunc nec ligula consectetur mollis in vel justo.</p>"
+            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet hendrerit volutpat. Sed in nunc nec ligula consectetur mollis in vel justo.</p>",
+            "link": ""
           }
         },
         "service_2": {
           "type": "service",
           "settings": {
             "title": "Manpower Solutions",
-            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet hendrerit volutpat. Sed in nunc nec ligula consectetur mollis in vel justo.</p>"
+            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet hendrerit volutpat. Sed in nunc nec ligula consectetur mollis in vel justo.</p>",
+            "link": ""
           }
         },
         "service_3": {
           "type": "service",
           "settings": {
             "title": "Models & Talents",
-            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet hendrerit volutpat. Sed in nunc nec ligula consectetur mollis in vel justo.</p>"
+            "text": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur imperdiet hendrerit volutpat. Sed in nunc nec ligula consectetur mollis in vel justo.</p>",
+            "link": ""
           }
         }
       },
-      "block_order": ["service_1", "service_2", "service_3"],
+      "block_order": [
+        "service_1",
+        "service_2",
+        "service_3"
+      ],
       "settings": {
-        "heading": "Our services"
+        "heading": "Our services",
+        "grayscale": true,
+        "heading_color": "#8cb43c",
+        "title_color": "#3d3d3d",
+        "highlight_color": "#8cb43c",
+        "text_color": "#555555",
+        "background_color": "#ffffff",
+        "padding": 80
+      }
+    },
+    "welcome_8CmBJc": {
+      "type": "welcome",
+      "name": "t:general.welcome",
+      "settings": {
+        "heading": "",
+        "text": "",
+        "heading_color": "#8cb43c",
+        "text_color": "#555555",
+        "background_color": "#ffffff",
+        "text_width": 1200,
+        "padding": 100
       }
     }
   },
@@ -141,6 +168,7 @@
     "hero_slider",
     "welcome",
     "features",
-    "services"
+    "services",
+    "welcome_8CmBJc"
   ]
 }
